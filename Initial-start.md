@@ -1,12 +1,12 @@
 # How start the project
-Run followed commands
+### Run followed commands
 ```bash
 git clone https://github.com/MaximSaveliev/freelancer_md.git
 cd freelancer_md
 code . # to run in VSCode
 ```
 
-### Run Fronend
+### Run Frontend
 ```bash
 cd freelancer_md
 cd frontend
