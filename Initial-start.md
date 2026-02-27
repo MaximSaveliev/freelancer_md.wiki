@@ -7,7 +7,7 @@ code . # to run in VSCode
 ```
 
 ### Before start implement any task
-Create pull changes from master create new branch and work in new branch
+Pull changes from master create new branch and work in new branch
 ```bash
 git checkout master
 git pull
